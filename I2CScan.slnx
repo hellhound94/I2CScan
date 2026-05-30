@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="I2CScan/I2CScan.vcxproj" Id="481aa093-4b44-4b3a-aeeb-3f3a070bc3b0" />
+</Solution>
